@@ -1,8 +1,8 @@
 {
-  "version": "2026.2",
+  "version": "2026.3",
   "taxYear": 2026,
-  "updated": "2026-08-16",
-  "comment": "Брекеты и вычеты: Tax Foundation, State Individual Income Tax Rates and Brackets, as of January 1, 2026. Личные exemption-вычеты свёрнуты в deduction; exemption-кредиты — в credit. Взносы: официальные объявления штатов на 2026. Все числа строками — Decimal не должен проходить через Double.",
+  "updated": "2026-12-20",
+  "comment": "Брекеты и вычеты: Tax Foundation, State Individual Income Tax Rates and Brackets, as of January 1, 2026. Личные exemption-вычеты свёрнуты в deduction; exemption-кредиты — в credit. Взносы: официальные объявления штатов на 2026. Все числа строками — Decimal не должен проходить через Double. 2026.3: исправления — WV ставки по SB 392 (2.11–4.58%), GA 4.99% и вычет 15000/30000 (HB 463), DC вычет 15000/30000, MA порог 9% 1107750, NJ взнос работника UI/WF 0.425% (база 44800).",
   "states": {
     "AL": {
       "name": "Alabama",
@@ -761,7 +761,7 @@
       "incomeTax": {
         "type": "graduated",
         "single": {
-          "deduction": "16100",
+          "deduction": "15000",
           "credit": "0",
           "brackets": [
             {
@@ -795,7 +795,7 @@
           ]
         },
         "married": {
-          "deduction": "32200",
+          "deduction": "30000",
           "credit": "0",
           "brackets": [
             {
@@ -843,22 +843,22 @@
       "incomeTax": {
         "type": "graduated",
         "single": {
-          "deduction": "12000",
+          "deduction": "15000",
           "credit": "0",
           "brackets": [
             {
               "floor": "0",
-              "rate": "0.0519"
+              "rate": "0.0499"
             }
           ]
         },
         "married": {
-          "deduction": "24000",
+          "deduction": "30000",
           "credit": "0",
           "brackets": [
             {
               "floor": "0",
-              "rate": "0.0519"
+              "rate": "0.0499"
             }
           ]
         }
@@ -1352,7 +1352,7 @@
               "rate": "0.05"
             },
             {
-              "floor": "1083150",
+              "floor": "1107750",
               "rate": "0.09"
             }
           ]
@@ -1366,7 +1366,7 @@
               "rate": "0.05"
             },
             {
-              "floor": "1083150",
+              "floor": "1107750",
               "rate": "0.09"
             }
           ]
@@ -1761,6 +1761,11 @@
           "name": "NJ FLI",
           "rate": "0.0023",
           "annualWageBase": "171100"
+        },
+        {
+          "name": "NJ UI/WF",
+          "rate": "0.00425",
+          "annualWageBase": "44800"
         }
       ]
     },
@@ -2459,23 +2464,23 @@
           "brackets": [
             {
               "floor": "0",
-              "rate": "0.0222"
+              "rate": "0.0211"
             },
             {
               "floor": "10000",
-              "rate": "0.0296"
+              "rate": "0.0281"
             },
             {
               "floor": "25000",
-              "rate": "0.0333"
+              "rate": "0.0316"
             },
             {
               "floor": "40000",
-              "rate": "0.0444"
+              "rate": "0.0422"
             },
             {
               "floor": "60000",
-              "rate": "0.0482"
+              "rate": "0.0458"
             }
           ]
         },
@@ -2485,23 +2490,23 @@
           "brackets": [
             {
               "floor": "0",
-              "rate": "0.0222"
+              "rate": "0.0211"
             },
             {
               "floor": "10000",
-              "rate": "0.0296"
+              "rate": "0.0281"
             },
             {
               "floor": "25000",
-              "rate": "0.0333"
+              "rate": "0.0316"
             },
             {
               "floor": "40000",
-              "rate": "0.0444"
+              "rate": "0.0422"
             },
             {
               "floor": "60000",
-              "rate": "0.0482"
+              "rate": "0.0458"
             }
           ]
         }
